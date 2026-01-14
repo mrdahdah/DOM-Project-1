@@ -66,3 +66,18 @@ main {
 .fa-trash-alt {
   color: #de6b5c;
 }
+.fa-heart.liked {
+  color: #e74c3c;
+}
+.card-body {
+  transition: opacity 300ms ease, transform 300ms ease;
+}
+.card-body.removing {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+.fa-minus-circle.disabled {
+  color: #bbb;
+  opacity: 0.6;
+  pointer-events: none;
+}
